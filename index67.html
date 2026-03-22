@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Цифровые технологии в медицине</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<style>
+  body { margin:0; font-family: 'Arial', sans-serif; scroll-behavior:smooth; line-height:1.6; background:#eef2f7; }
+  header { text-align:center; padding:30px; background: linear-gradient(90deg,#0f172a,#1e3a8a); color:white; }
+  header h1{margin:0;font-size:2.2em;}
+  header p{margin-top:5px;font-size:1em;color:#cbd5e1;}
+  nav{background:#1e40af;display:flex;justify-content:center;flex-wrap:wrap;position:sticky;top:0;z-index:1000;}
+  nav a{color:white;padding:15px 20px;text-decoration:none;font-weight:bold;transition:0.3s;}
+  nav a:hover{background:#2563eb;transform:scale(1.05);border-radius:5px;}
+  section{padding:70px 20px;max-width:1200px;margin:auto;opacity:0;transform:translateY(50px);transition:all 0.7s ease-out;border-radius:10px;margin-bottom:20px;}
+  section.visible{opacity:1;transform:translateY(0);}
+  h2{margin-bottom:25px;border-bottom:3px solid #3b82f6;display:inline-block;padding-bottom:5px;}
+  .card-container{display:flex;flex-wrap:wrap;gap:20px;}
+  .card{background:white;padding:25px;flex:1 1 280px;border-radius:12px;box-shadow:0 8px 20px rgba(0,0,0,0.15);transition:0.3s;}
+  .card:hover{transform:translateY(-7px);box-shadow:0 12px 25px rgba(0,0,0,0.25);}
+  .icon{color:#2563eb;margin-right:8px;}
+  #topBtn{display:none;position:fixed;bottom:30px;right:30px;font-size:18px;background:#2563eb;color:white;border:none;padding:12px 18px;border-radius:50%;cursor:pointer;box-shadow:0 5px 12px rgba(0,0,0,0.3);transition:0.3s;}
+  #topBtn:hover{background:#1e40af;}
+  footer{background:#0f172a;color:#cbd5e1;text-align:center;padding:30px;margin-top:20px;}
+  @media(max-width:768px){ nav a{padding:12px 10px;} section{padding:50px 15px;} .card-container{flex-direction:column;} }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Цифровые технологии в медицине</h1>
+  <p>Проект по информатике, 10 класс, 2026</p>
+</header>
+
+<nav>
+  <a href="#main"><i class="fas fa-home icon"></i>Главная</a>
+  <a href="#ai"><i class="fas fa-robot icon"></i>Искусственный интеллект</a>
+  <a href="#telemedicine"><i class="fas fa-video icon"></i>Телемедицина</a>
+  <a href="#emr"><i class="fas fa-notes-medical icon"></i>ЭМК</a>
+  <a href="#labs"><i class="fas fa-flask icon"></i>Лаборатории</a>
+  <a href="#robots"><i class="fas fa-cogs icon"></i>Роботы</a>
+  <a href="#training"><i class="fas fa-chalkboard-teacher icon"></i>Обучение</a>
+  <a href="#conclusion"><i class="fas fa-check icon"></i>Заключение</a>
+</nav>
+
+<!-- Главная / Введение -->
+<section id="main" style="background: linear-gradient(135deg,#0f172a,#1e3a8a); color:white;">
+  <h2>Введение</h2>
+  <p>Информатика в медицине является ключевым инструментом современной медицины. Она позволяет обрабатывать огромные массивы медицинских данных, ускорять диагностику, повышать точность анализов, обеспечивать хранение и безопасный обмен информацией между медицинскими учреждениями.</p>
+  <p>Цифровизация здравоохранения важна как в России, так и в мире. Современные технологии позволяют врачам сосредоточиться на пациентах, а не на бумажной работе, улучшая качество медицинской помощи и делая её доступной даже в удалённых регионах.</p>
+  <p>Цель проекта: изучить роль информатики в профессии врача и создать сайт, наглядно демонстрирующий применение цифровых технологий.</p>
+</section>
+
+<!-- Искусственный интеллект -->
+<section id="ai" style="background:#f0f8ff; color:#1f2937;">
+  <h2>Искусственный интеллект</h2>
+  <div class="card-container">
+    <div class="card">
+      <h3><i class="fas fa-robot icon"></i>Применение AI</h3>
+      <p>AI используется для анализа медицинских изображений, результатов анализов и данных о пациентах. Применение AI позволяет выявлять патологии на ранних стадиях, прогнозировать развитие заболеваний и оптимизировать план лечения.</p>
+    </div>
+    <div class="card">
+      <h3><i class="fas fa-chart-line icon"></i>Преимущества и ограничения</h3>
+      <p>AI снижает вероятность ошибок, ускоряет диагностику и помогает врачам в сложных случаях. Ограничения: высокая стоимость, необходимость обучения персонала и этические вопросы.</p>
+    </div>
+    <div class="card">
+      <h3><i class="fas fa-lightbulb icon"></i>Этические аспекты</h3>
+      <p>Важно, чтобы решения AI не заменяли врача полностью и использовались как вспомогательный инструмент, а все данные пациентов оставались конфиденциальными.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Телемедицина -->
+<section id="telemedicine" style="background:#e0f2fe; color:#1e40af;">
+  <h2>Телемедицина</h2>
+  <div class="card-container">
+    <div class="card">
+      <h3><i class="fas fa-video icon"></i>Консультации</h3>
+      <p>Телемедицина позволяет пациентам получать консультации онлайн, передавать результаты обследований, экономить время и ресурсы как врача, так и пациента.</p>
+    </div>
+    <div class="card">
+      <h3><i class="fas fa-network-wired icon"></i>Мониторинг</h3>
+      <p>Системы телемедицины позволяют врачам контролировать состояние пациентов дистанционно, что особенно важно при хронических заболеваниях и в удалённых регионах.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Электронные медицинские карты -->
+<section id="emr" style="background:#fff7ed; color:#78350f;">
+  <h2>Электронные медицинские карты</h2>
+  <div class="card-container">
+    <div class="card">
+      <h3><i class="fas fa-notes-medical icon"></i>Структура и функции</h3>
+      <p>ЭМК содержит историю болезни, анализы, назначения, отчеты и позволяет врачу быстро получить полную информацию о пациенте.</p>
+    </div>
+    <div class="card">
+      <h3><i class="fas fa-shield-alt icon"></i>Безопасность</h3>
+      <p>Все данные защищены, соблюдаются правила конфиденциальности и законодательство о персональных данных.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Цифровые лаборатории -->
+<section id="labs" style="background:#fef3c7; color:#78350f;">
+  <h2>Цифровые лаборатории</h2>
+  <div class="card-container">
+    <div class="card">
+      <h3><i class="fas fa-flask icon"></i>Автоматизация</h3>
+      <p>Цифровые лаборатории ускоряют тесты, автоматизируют сбор данных и минимизируют ошибки, повышая точность результатов.</p>
+    </div>
+    <div class="card">
+      <h3><i class="fas fa-database icon"></i>Обработка данных</h3>
+      <p>Интеграция с AI позволяет проводить сложный анализ данных, прогнозировать заболевания и разрабатывать оптимальные схемы лечения.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Роботы -->
+<section id="robots" style="background:#f0fdf4; color:#065f46;">
+  <h2>Роботизированные системы</h2>
+  <div class="card-container">
+    <div class="card">
+      <h3><i class="fas fa-cogs icon"></i>Хирургические роботы</h3>
+      <p>Используются для точных операций с минимальной инвазивностью, повышают безопасность пациентов и эффективность хирургических процедур.</p>
+    </div>
+    <div class="card">
+      <h3><i class="fas fa-hand-holding-medical icon"></i>Протезирование</h3>
+      <p>Бионические протезы и роботизированные ассистенты помогают восстанавливать функции организма после травм и заболеваний.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Обучение -->
+<section id="training" style="background:#f0f0f0; color:#1f2937;">
+  <h2>Онлайн-обучение и симуляции</h2>
+  <div class="card-container">
+    <div class="card">
+      <h3><i class="fas fa-chalkboard-teacher icon"></i>Курсы</h3>
+      <p>Онлайн-курсы и тренинги позволяют врачам повышать квалификацию, изучать новые технологии и симуляции операций.</p>
+    </div>
+    <div class="card">
+      <h3><i class="fas fa-laptop-code icon"></i>Симуляторы</h3>
+      <p>Виртуальные тренажеры позволяют отрабатывать навыки безопасно до работы с пациентами.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Заключение -->
+<section id="conclusion" style="background: linear-gradient(135deg,#1e3a8a,#2563eb); color:white;">
+  <h2>Заключение</h2>
+  <p>Сайт демонстрирует применение информатики в медицине на всех уровнях: диагностика, лечение, лаборатории, роботизация и обучение. Каждый раздел оформлен как отдельный слайд с уникальным дизайном, что делает проект наглядным, удобным и информативным.</p>
+</section>
+
+<button id="topBtn" onclick="topFunction()"><i class="fas fa-arrow-up"></i></button>
+
+<footer>
+  <p>&copy; 2026 Проект по информатике, 10 класс</p>
+</footer>
+
+<script>
+const sections=document.querySelectorAll('section');
+const observer=new IntersectionObserver(entries=>{
+entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('visible');}});
+},{threshold:0.1});
+sections.forEach(section=>observer.observe(section));
+
+const topBtn=document.getElementById("topBtn");
+window.onscroll=function(){if(document.body.scrollTop>300||document.documentElement.scrollTop>300){topBtn.style.display="block";}else{topBtn.style.display="none";}};
+function topFunction(){window.scrollTo({top:0, behavior:'smooth'});}
+</script>
+
+</body>
+</html>
